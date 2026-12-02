@@ -1,5 +1,4 @@
-const fs = require('fs'), path = require('path');
-const root = 'ffpanel';
+const iOS = 'ffpanel';
 fs.mkdirSync(path.join(root, '.github/workflows'), { recursive: true });
 const F = {};
 
@@ -13,7 +12,7 @@ Maintainer: Venice
 
 F['Makefile'] = `TARGET := iphone:clang:latest:13.0
 ARCHS := arm64
-INSTALL_TARGET_PROCESSES := FreeFire FreeFireMAX
+INSTALL_TARGET_PROCESSES := FreeFire FreeFire
 include $(THEOS)/makefiles/common.mk
 TWEAK_NAME := FFPanel
 FFPanel_FILES := Tweak.xm Panel.m Aim.mm ESPView.m
